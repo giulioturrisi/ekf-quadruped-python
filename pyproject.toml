@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ekf-legged-robot"
+version = "0.1.0"
+description = "Contact-aided EKF for quadrupeds, in numpy with MuJoCo kinematics"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "mujoco",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ekf_legged_robot*"]
+
+[tool.isort]
+atomic = true
+profile = "black"
+line_length = 120
+py_version = 310
+known_firstparty = "ekf_legged_robot"
+known_local_folder = "config"
+
+[tool.pyright]
+exclude = ["**/__pycache__", ".git", ".pixi"]
+typeCheckingMode = "basic"
+pythonVersion = "3.10"
+reportMissingImports = "none"
+reportMissingModuleSource = "none"

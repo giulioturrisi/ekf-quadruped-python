@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/gturrisi-iit.local/other_ws_home/iekf-legged-robot-pytorch/ros2_ws/build/unitree_go/cmake_install.cmake",
-		"/home/gturrisi-iit.local/other_ws_home/iekf-legged-robot-pytorch/ros2_ws/build/unitree_go/unitree_go__py/cmake_install.cmake",
-		"/home/gturrisi-iit.local/other_ws_home/iekf-legged-robot-pytorch/ros2_ws/build/unitree_go/unitree_go__rs/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
