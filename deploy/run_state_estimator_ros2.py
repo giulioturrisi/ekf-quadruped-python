@@ -96,7 +96,7 @@ class StateEstimatorROS2(Node):
         # BlindState index of each joint of config.joint_names, from BlindState.joints_name (first message).
         self.joint_indices: list[int] | None = None
 
-        self.subscription_blind_state = self.create_subscription(BlindState, "/blind_state", self.blind_state_callback, 1)
+        self.subscription_blind_state = self.create_subscription(BlindState, "/blind_state_legged", self.blind_state_callback, 1)
         self.subscription_imu = self.create_subscription(Imu, "/imu", self.imu_callback, 1)
         self.publisher_estimated_base_state = self.create_publisher(BaseState, "/base_state_ekf", 1)
 
